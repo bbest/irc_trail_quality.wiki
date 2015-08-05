@@ -23,9 +23,12 @@ Once you're images are individually georectified, you'll want to bring them toge
 
 ## Volumetric analysis
 
-See [Recommended Desktop 3D Mapping Software](http://copter.ardupilot.com/wiki/common-3d-mapping/#recommended_desktop_3d_mapping_software], especially:
+See [Recommended Desktop 3D Mapping Software](http://copter.ardupilot.com/wiki/common-3d-mapping/#recommended_desktop_3d_mapping_software) and [OpenTopography Tool Registry](http://opentopo.sdsc.edu/gridsphere/gridsphere?cid=contributeframeportlet&gs_action=listTools), especially:
 
-- [OpenDroneMap](http://opendronemap.github.io/odm/): pen Source Toolkit for processing Civilian Drone Imagery. Scroll to bottom of README for more on installation and running. Also see [2015 FOSS4G presentation (pdf) ](https://github.com/OpenDroneMap/presentations/raw/master/foss4gna2015/foss4gna_odm_2015_mather.pdf).
+- [OpenDroneMap](http://opendronemap.github.io/odm/): Open Source Toolkit for processing Civilian Drone Imagery. Scroll to bottom of README for more on installation and running. Also see:
+  - [2015 FOSS4G presentation (pdf)](https://github.com/OpenDroneMap/presentations/raw/master/foss4gna2015/foss4gna_odm_2015_mather.pdf
+  - [OpenDroneMap/odm_data_apt](https://github.com/OpenDroneMap/odm_data_apt) Trail (sidewalk) OpenDroneMap test dataset.
+  - [Announcing OpenDroneMap — Software for civilian (and humanitarian?) UAS post processing « Smathermather's Weblog](https://smathermather.wordpress.com/2014/09/15/announcing-opendronemap-software-for-civilian-and-humanitarian-uas-post-processing/): process from unreferenced overlapping photos to an unreferenced point cloud. Directions are included in the repo to create a mesh and UV textured mesh as the subsequent steps, but the aim is to have this all automated in a single work flow.
 
 ## Other Resources
 - Companies doing drone work
@@ -47,7 +50,7 @@ based on powerful imagery-based analysis." [Noelle Phares](https://www.linkedin.
 - Expect to see a GoPro drone by early 2015, so might want to hold off on above purcahases. See [Why GoPro Decided To Build A Drone - Forbes](http://www.forbes.com/sites/ryanmac/2015/06/12/why-gopro-decided-to-build-a-drone/).
 - For kicks and giggles, check out [Lily - The Camera That Follows You](https://www.lily.camera/)
 
-## Notes on TNC Process
+## Notes on TNC IRC Process
 - Zach Prestige? from TNC
 - SD TNC owns 2 drones, GIS analyst has knowledge. Using free [Pix4D](https://pix4d.com/buy_rent/) to stitch photos, but trouble with fisheye images. Haven't given sufficient resources in house, so considering hand off externally.
 - taking measurements on how trails changing on protected area ranches. trail width. changing trail depth, erosion issues, trailside vegetation. seed spread through hikers, opening up canopy layer for diff't invasives, etc. 5 yrs of data collection. Graham last summer. looking at using drones. Q's on how changing: trail widths, adjacent veg, trail depth. wash away of outside. High res DEM? eg 15 cm washout from trail. volumetric. mining app via UCSB.
@@ -60,26 +63,8 @@ based on powerful imagery-based analysis." [Noelle Phares](https://www.linkedin.
 - shapefile? any other recorded file from drone mapping
 - ArcMap, Google Earth. Add a point.
 - red pie trays in advance when shooting
-- steve schill caribbean
 
 
-* [Inbox (3,748) - bbest@nceas.ucsb.edu - NCEAS Mail](https://mail.google.com/mail/u/1/#inbox)
-* [Inbox – bdbest@gmail.com](https://inbox.google.com/u/0/search/berry?pli=1)
-* [questions about UAV basics - bdbest@gmail.com - Gmail](https://mail.google.com/mail/u/0/#search/eliza/14ee5560bf0997bb)
-* [Google Calendar - Week of Aug 10, 2015](https://www.google.com/calendar/render??#main_7%7Cweek-2+23306+23312+23308)
-* [Create New Page · bbest/irc_trail_quality Wiki](https://github.com/bbest/irc_trail_quality/wiki/_new)
-* [Georeferencing in ArcMap Tutorial - YouTube](https://www.youtube.com/watch?v=PHtxbpboDro)
-* [ArcGIS Help 10.1 - Fundamentals of georeferencing a raster dataset](http://resources.arcgis.com/en/help/main/10.1/index.html#//009t000000mn000000)
-* [Reducing Ship Strikes to North Atlantic Right Whales :: NOAA Fisheries](http://www.nmfs.noaa.gov/pr/shipstrike/)
-* [Ship Strike Reduction :: Greater Atlantic Regional Fisheries Office](http://www.greateratlantic.fisheries.noaa.gov/protected/shipstrike/)
-* [More Information on Right Whale Ship Strikes :: NOAA Fisheries](http://www.nmfs.noaa.gov/pr/shipstrike/archive.htm)
-* [zach tnc - Google Search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=zach%20tnc)
-* [Zach Ferdana | LinkedIn](https://www.linkedin.com/pub/zach-ferdana/52/62a/629)
-* [DroneDeploy - Simple Fast Drone Software for Business](https://www.dronedeploy.com/)
-* [open source drone mapping - Google Search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=open+source+drone+mapping)
-* [Drone Mapper Products and Services | Drone Mapper Imagery Processing](https://dronemapper.com/products)
-* [Pix4Dmapper, Buy or Rent](https://pix4d.com/buy_rent/)
-* [OpenDroneMap About](http://opendronemap.github.io/odm/pages/about.html)
 * [NSF OpenTopography Facility | Home](http://opentopography.org/)
 * [NSF OpenTopography Facility](http://opentopo.sdsc.edu/gridsphere/gridsphere?cid=contributeframeportlet&gs_action=listTools)
 * [NSF OpenTopography Facility | Home](http://opentopography.org/)

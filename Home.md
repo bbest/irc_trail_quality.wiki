@@ -37,7 +37,7 @@ See [Recommended Desktop 3D Mapping Software](http://copter.ardupilot.com/wiki/c
   - [Creating Maps From Drone Imagery | Mapbox](https://www.mapbox.com/blog/processing-drone-imagery/)
 - Companies doing drone work:
   - [Mavrx inc](http://www.mavrx.co/): "From pixels to profits. Optimize inputs and take timely actions,
-based on powerful imagery-based analysis." [Noelle Phares](https://www.linkedin.com/pub/noelle-phares/6a/683/a06) working there now.
+based on powerful imagery-based analysis." Bren grad [Noelle Phares](https://www.linkedin.com/pub/noelle-phares/6a/683/a06) working there now.
   - [DroneDeploy](https://www.dronedeploy.com): apps for agricultural NDVI to mining volumetric differencing
   - [Drone Mapper Imagery Processing](https://dronemapper.com/)
 - Conservation drone applications, especially with TNC

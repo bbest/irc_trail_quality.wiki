@@ -26,7 +26,7 @@ Once you're images are individually georectified, you'll want to bring them toge
 See [Recommended Desktop 3D Mapping Software](http://copter.ardupilot.com/wiki/common-3d-mapping/#recommended_desktop_3d_mapping_software) and [OpenTopography Tool Registry](http://opentopo.sdsc.edu/gridsphere/gridsphere?cid=contributeframeportlet&gs_action=listTools), especially:
 
 - [OpenDroneMap](http://opendronemap.github.io/odm/): Open Source Toolkit for processing Civilian Drone Imagery. Scroll to bottom of README for more on installation and running. Also see:
-  - [2015 FOSS4G presentation (pdf)](https://github.com/OpenDroneMap/presentations/raw/master/foss4gna2015/foss4gna_odm_2015_mather.pdf
+  - [2015 FOSS4G presentation (pdf)](https://github.com/OpenDroneMap/presentations/raw/master/foss4gna2015/foss4gna_odm_2015_mather.pdf)
   - [OpenDroneMap/odm_data_apt](https://github.com/OpenDroneMap/odm_data_apt) Trail (sidewalk) OpenDroneMap test dataset.
   - [Announcing OpenDroneMap — Software for civilian (and humanitarian?) UAS post processing « Smathermather's Weblog](https://smathermather.wordpress.com/2014/09/15/announcing-opendronemap-software-for-civilian-and-humanitarian-uas-post-processing/): process from unreferenced overlapping photos to an unreferenced point cloud. Directions are included in the repo to create a mesh and UV textured mesh as the subsequent steps, but the aim is to have this all automated in a single work flow.
 - [Pix4Dmapper, Buy or Rent](https://pix4d.com/buy_rent/)

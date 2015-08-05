@@ -29,12 +29,17 @@ See [Recommended Desktop 3D Mapping Software](http://copter.ardupilot.com/wiki/c
   - [2015 FOSS4G presentation (pdf)](https://github.com/OpenDroneMap/presentations/raw/master/foss4gna2015/foss4gna_odm_2015_mather.pdf
   - [OpenDroneMap/odm_data_apt](https://github.com/OpenDroneMap/odm_data_apt) Trail (sidewalk) OpenDroneMap test dataset.
   - [Announcing OpenDroneMap — Software for civilian (and humanitarian?) UAS post processing « Smathermather's Weblog](https://smathermather.wordpress.com/2014/09/15/announcing-opendronemap-software-for-civilian-and-humanitarian-uas-post-processing/): process from unreferenced overlapping photos to an unreferenced point cloud. Directions are included in the repo to create a mesh and UV textured mesh as the subsequent steps, but the aim is to have this all automated in a single work flow.
+- [Pix4Dmapper, Buy or Rent](https://pix4d.com/buy_rent/)
 
 ## Other Resources
-- Companies doing drone work
+- Post-processing tutorials
+  - [Tutorials for UAV Image Post Processing](http://flightriot.com/tutorials/post-processing/)
+  - [Creating Maps From Drone Imagery | Mapbox](https://www.mapbox.com/blog/processing-drone-imagery/)
+- Companies doing drone work:
   - [Mavrx inc](http://www.mavrx.co/): "From pixels to profits. Optimize inputs and take timely actions,
 based on powerful imagery-based analysis." [Noelle Phares](https://www.linkedin.com/pub/noelle-phares/6a/683/a06) working there now.
   - [DroneDeploy](https://www.dronedeploy.com): apps for agricultural NDVI to mining volumetric differencing
+  - [Drone Mapper Imagery Processing](https://dronemapper.com/)
 - Conservation drone applications, especially with TNC
   - [ConservationDrones.org](http://conservationdrones.org/): great resource for DIY drones and conservation applications
   - [Nature Conservancy of Canada using drone to map Pugwash River Estuary - Local - Cumberland News Now](http://www.cumberlandnewsnow.com/News/Local/2014-10-27/article-3918270/Nature-Conservancy-of-Canada-using-drone-to-map-Pugwash-River-Estuary/1)
@@ -44,7 +49,7 @@ based on powerful imagery-based analysis." [Noelle Phares](https://www.linkedin.
   - [Of Drones and Cranes: UAV Technology Aids Bird Conservation | Cool Green Science](http://blog.nature.org/science/2014/03/06/drones-uav-sandhill-cranes-california-wetlands/)
   - [Green Tech: Remote-Controlled Conservation | Cool Green Science](http://blog.nature.org/science/2013/02/11/tech-remote-controlled-conservation/)
 
-## Drone Companies
+## Drone Hardware
 - [DJI](http://www.dji.com) is the leader in the field, with the latest being the [Phantom 3 series](http://www.dji.com/products/phantom-3-series). All integrated.
 - [3D Robotics](http://3drobotics.com/solo-drone/). Like their [Solo](http://3drobotics.com/solo-drone/) because gimble and camera separate catering to GoPro cameras, with ability to use iphone / ipad. So individual technology can upgrade without needing whole new drone.
 - Expect to see a GoPro drone by early 2015, so might want to hold off on above purcahases. See [Why GoPro Decided To Build A Drone - Forbes](http://www.forbes.com/sites/ryanmac/2015/06/12/why-gopro-decided-to-build-a-drone/).
@@ -63,45 +68,3 @@ based on powerful imagery-based analysis." [Noelle Phares](https://www.linkedin.
 - shapefile? any other recorded file from drone mapping
 - ArcMap, Google Earth. Add a point.
 - red pie trays in advance when shooting
-
-
-* [NSF OpenTopography Facility | Home](http://opentopography.org/)
-* [NSF OpenTopography Facility](http://opentopo.sdsc.edu/gridsphere/gridsphere?cid=contributeframeportlet&gs_action=listTools)
-* [NSF OpenTopography Facility | Home](http://opentopography.org/)
-* [OpenDroneMap/odm_data_apt](https://github.com/OpenDroneMap/odm_data_apt)
-* [Creating Maps From Drone Imagery | Mapbox](https://www.mapbox.com/blog/processing-drone-imagery/)
-* [Drone Mapping - Tutorials - Post Processing - User Community](http://flightriot.com/)
-* [aerial - Are there any open source tools for the processing of UAV images? - Geographic Information Systems Stack Exchange](http://gis.stackexchange.com/questions/79403/are-there-any-open-source-tools-for-the-processing-of-uav-images)
-* [Public Lab: OpenDroneMap: Open Source Toolkit for processing Civilian Drone Imagery gets orthophotos](http://publiclab.org/notes/smathermather/12-23-2014/opendronemap-open-source-toolkit-for-processing-civilian-drone-imagery-gets-orthophotos)
-* [common-3d Mapping | Copter](http://copter.ardupilot.com/wiki/common-3d-mapping/)
-* [OpenDroneMap odm_data_apt - Google Search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=OpenDroneMap+odm_data_apt&start=10)
-* [Announcing OpenDroneMap — Software for civilian (and humanitarian?) UAS post processing « Smathermather's Weblog](https://smathermather.wordpress.com/2014/09/15/announcing-opendronemap-software-for-civilian-and-humanitarian-uas-post-processing/)
-* [odm_data_apt/README.md at master · OpenDroneMap/odm_data_apt](https://github.com/OpenDroneMap/odm_data_apt/blob/master/README.md)
-* [OpenDroneMap](https://github.com/OpenDroneMap)
-* [OpenDroneMap/presentations](https://github.com/OpenDroneMap/presentations)
-* [OpenDroneMap/OpenDroneMap](https://github.com/OpenDroneMap/OpenDroneMap)
-* [OpenDroneMap/odm_data](https://github.com/OpenDroneMap/odm_data)
-* [qwesda/BundlerTools](https://github.com/qwesda/BundlerTools)
-* [OpenDroneMap/OpenDroneMap](https://github.com/OpenDroneMap/OpenDroneMap)
-* [Issues · OpenDroneMap/odm_data_apt](https://github.com/OpenDroneMap/odm_data_apt/issues)
-
-
-* [tnc drone mapping - Google Search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=tnc%20drone%20mapping)
-* [Innovation: Drone Mapping of Coral Reefs and Coastal Zone | Cool Green Science](http://blog.nature.org/science/2014/08/11/innovation-drone-mapping-of-coral-reefs-and-the-coastal-zone/)
-* [Drones | Cool Green Science](http://blog.nature.org/science/tag/drones/)
-* [Conservation Goes High Tech - The Nature Conservancy, California](https://www.conserveca.org/our-stories/all/2-blog/178-using-technology-to-save-the-planet)
-* [Why Americans should give drones a chance - The Washington Post](http://www.washingtonpost.com/news/innovations/wp/2015/01/06/why-americans-should-give-drones-a-chance/)
-* [(6) Drone Mapping of Coral Reefs and the Coastal... - Athena Consulting, Palm Beach](https://www.facebook.com/Athena.Consulting/posts/888639534499522)
-* [Nature Conservancy of Canada using drone to map Pugwash River Estuary - Local - Cumberland News Now](http://www.cumberlandnewsnow.com/News/Local/2014-10-27/article-3918270/Nature-Conservancy-of-Canada-using-drone-to-map-Pugwash-River-Estuary/1)
-* [conservationdrones.org](http://conservationdrones.org/)
-* [drone trail methods - Google Search](https://www.google.com/search?q=drone+trail+quality&oq=drone+trail+quality&aqs=chrome..69i57.5202j0j1&sourceid=chrome&es_sm=91&ie=UTF-8#q=drone+trail+methods)
-* [Sports, Drones, and Follow-Me Aerial Action Imagery: A State of the Industry | DC Rainmaker](http://www.dcrainmaker.com/2015/02/drone-sports-usage.html)
-* [Amazon.com: drones: Toys & Games](http://www.amazon.com/gp/search/ref=as_li_ss_tl?fst=as:off&rh=n:165793011,k:drones&keywords=drones&ie=UTF8&qid=1431246529&rnid=2941120011&linkCode=sl2&tag=mpspringer00-20&linkId=UNRLQAXRACPUTF5Y)
-* [Drone Remote Surveillance System - Scout Camera and Integrated Remote Operating System FREE S&H STC-DRNSYS1. Drone Digital Cameras.](http://www.opticsplanet.com/drone-remote-surveillance-sysytem.html)
-* [15 Ridiculously Cool RC Drones For Sale - Faveable - The Best Men's Stuff Online. Men’s Style, Gadgets, Watches & More.](http://faveable.com/articles/74/best-rc-drones)
-* [Ghost Drone: Aerial filming has never been easier! | Indiegogo](https://www.indiegogo.com/projects/ghost-drone-aerial-filming-has-never-been-easier#/story)
-* [TrailMethods](http://trailmethods.com/)
-* [How It Works: A Self-Tracking Drone | Popular Science](http://www.popsci.com/how-it-works-self-tracking-drone)
-* [The Drone Report: Do Unmanned Aerial Systems Have a Place in Hunting and Fishing? | Field & Stream](http://www.fieldandstream.com/articles/hunting/2014/03/drone-report-do-unmanned-aerial-systems-have-place-hunting-and-fishing)
-* [Do drones belong on the hunt? | goHUNT](http://www.gohunt.com/read/do-drones-belong-on-the-hunt)
-* [Creating Drone Images and Panoramas](http://www.arachnoid.com/drones/drone_images.html)
